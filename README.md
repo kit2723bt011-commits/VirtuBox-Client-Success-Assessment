@@ -1,6 +1,4 @@
 # VirtuBox-Client-Success-Assessment
-Client Success Assessment - VirtuBox
-VirtuBox – Client Success Assessment
 
 Candidate: Durgadevi S.
 Position: Trainee – Client Success
